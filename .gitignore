@@ -1,0 +1,12 @@
+/venv
+/__pycache__/
+*.csv
+*.log
+*.parquet
+*.parquet.*
+*.pyc
+*.pycompiled
+bronze/
+silver/
+gold/
+.env
